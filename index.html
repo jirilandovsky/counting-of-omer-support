@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counting of Omer — Support</title>
+<meta name="description" content="Support and contact for the Counting of Omer iOS app — a Chabad-rooted companion for Sefirat HaOmer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Hind:wght@400;500;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+  :root {
+    --bg: #faf8f5;
+    --bg-alt: #f5f0eb;
+    --cream: #f0e8e1;
+    --brown: #6b4423;
+    --tan: #d4cdc4;
+    --gold: #c4a97d;
+    --accent: #d9904a;
+    --text: #333333;
+    --text-soft: rgba(51,51,51,0.72);
+    --text-muted: rgba(51,51,51,0.55);
+    --shadow: 0 4px 18px rgba(64, 36, 12, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1c1e;
+      --bg-alt: #2c2c2e;
+      --cream: #3a3a3c;
+      --brown: #d4a574;
+      --tan: #48453e;
+      --gold: #d4b98e;
+      --accent: #e59f61;
+      --text: #e5e5e7;
+      --text-soft: rgba(229,229,231,0.78);
+      --text-muted: rgba(229,229,231,0.55);
+      --shadow: 0 4px 18px rgba(0,0,0,0.4);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Hind", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+  header {
+    text-align: center;
+    padding: 24px 0 12px;
+  }
+  .icon-mark {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    margin: 0 auto 18px;
+    display: block;
+    box-shadow: var(--shadow);
+    background: var(--cream);
+  }
+  h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+    font-size: 36px;
+    color: var(--brown);
+    margin: 0 0 8px;
+    letter-spacing: -0.01em;
+  }
+  .tagline {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-style: italic;
+    font-size: 19px;
+    color: var(--gold);
+    margin: 0 0 32px;
+  }
+  h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: var(--brown);
+    margin: 36px 0 12px;
+    letter-spacing: -0.005em;
+  }
+  h3 {
+    font-family: "Hind", sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+    color: var(--text);
+    margin: 20px 0 6px;
+  }
+  p { margin: 10px 0; color: var(--text-soft); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover, a:focus { text-decoration: underline; }
+  .card {
+    background: var(--bg-alt);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin: 18px 0;
+    box-shadow: var(--shadow);
+  }
+  .contact-card {
+    background: var(--cream);
+  }
+  .contact-card a {
+    font-weight: 600;
+    font-size: 19px;
+  }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; color: var(--text-soft); }
+  details {
+    border-bottom: 1px solid var(--tan);
+    padding: 14px 0;
+  }
+  details:first-of-type { border-top: 1px solid var(--tan); }
+  summary {
+    cursor: pointer;
+    font-family: "Hind", sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+    color: var(--text);
+    padding: 4px 0;
+    list-style: none;
+    position: relative;
+    padding-right: 28px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+";
+    position: absolute;
+    right: 4px;
+    top: 0;
+    font-weight: 400;
+    color: var(--accent);
+    font-size: 22px;
+    line-height: 1;
+  }
+  details[open] summary::after { content: "−"; }
+  details > p, details > ul {
+    margin-top: 8px;
+    color: var(--text-soft);
+    font-size: 16px;
+  }
+  hr {
+    border: 0;
+    border-top: 1px solid var(--tan);
+    margin: 36px 0;
+  }
+  footer {
+    text-align: center;
+    margin-top: 48px;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-style: italic;
+  }
+  .nav-strip {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 18px 0 8px;
+    font-size: 15px;
+  }
+  .nav-strip a {
+    color: var(--text-soft);
+  }
+  @media (max-width: 480px) {
+    .wrap { padding: 20px 16px 60px; }
+    h1 { font-size: 30px; }
+    h2 { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <img class="icon-mark" src="icon.png" alt="Counting of Omer app icon" onerror="this.style.display='none'">
+  <h1>Counting of Omer</h1>
+  <p class="tagline">A Chabad-rooted companion for Sefirat HaOmer</p>
+  <nav class="nav-strip">
+    <a href="#about">About</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About the app</h2>
+  <p>Counting of Omer accompanies you through the 49 days that bridge Pesach and Shavuot. Each day reveals its two sefirot — the divine attributes through which kindness reaches the world — and offers a focused inner avodah drawn from the Tanya, Likutei Torah, Hemshech 5666, and the talks of the Lubavitcher Rebbe.</p>
+  <p>The app is offline-first. There are no accounts, no servers, no advertising, and no tracking. Your only choice is the time of your daily reminder.</p>
+</section>
+
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+
+  <details>
+    <summary>When does the daily count begin?</summary>
+    <p>Sefirat HaOmer begins on the second night of Pesach (16 Nisan) and continues for 49 nights, ending the night before Shavuot. Each day's count is recited <em>at night</em>, after nightfall (tzeit hakochavim). The app is timed accordingly — the day shown after sunset is the day you should count that evening.</p>
+  </details>
+
+  <details>
+    <summary>Why didn't I get a notification today?</summary>
+    <p>First open <strong>Settings → Notifications</strong> in the app and confirm that notifications are enabled. Then check iOS Settings → Notifications → Counting of Omer and ensure <strong>Allow Notifications</strong> is on, with at least <strong>Banners</strong> and <strong>Sounds</strong> enabled.</p>
+    <p>The reminder fires at the time you've set in the app. The default is 21:30 — late enough to be after sunset in most regions. If the sun sets later in your area during the summer count, push the time later in Settings.</p>
+  </details>
+
+  <details>
+    <summary>The reminder time should follow sunset where I live. Will the app do this?</summary>
+    <p>Not in the current version. The app uses a fixed time you set yourself rather than the local sunset. The Rebbe encouraged that the count be recited as soon as the night begins, so we recommend setting the time slightly after the latest expected sunset in your region (e.g. 21:30–22:00 for most northern-hemisphere locations during the count).</p>
+  </details>
+
+  <details>
+    <summary>I forgot to count one night. What should I do?</summary>
+    <p>According to halacha, if a day was missed completely (you neither counted at night nor during the following day), one continues counting on subsequent nights but without reciting the blessing. Consult your rabbi for your specific situation. The app will continue to display the correct daily count regardless.</p>
+  </details>
+
+  <details>
+    <summary>Can I use the app without notifications?</summary>
+    <p>Yes. The app is fully usable as a daily reading and reference companion without notifications. Just decline the prompt at first launch, or disable notifications at any time in Settings.</p>
+  </details>
+
+  <details>
+    <summary>Why are some days marked specially?</summary>
+    <p>Day 33 is <strong>Lag BaOmer</strong> — the yahrtzeit of Rashbi (Rabbi Shimon bar Yochai). The day after day 49 is <strong>Shavuot</strong>, the festival of the Giving of the Torah. Both are highlighted on the calendar with their own glyphs.</p>
+  </details>
+
+  <details>
+    <summary>What sources does the content draw from?</summary>
+    <p>The daily content is rooted in classical Chabad sources: Tanya (Likutei Amarim), Likutei Torah, Sefer HaMaamarim, Hemshech 5666 of the Rebbe Rashab, the talks (sichot) and letters (igrot kodesh) of the Lubavitcher Rebbe, and well-known Chassidic stories of the Chabad rebbes (Alter Rebbe, Mitteler Rebbe, Tzemach Tzedek, Rebbe Maharash, Rebbe Rashab, Friediker Rebbe, the Rebbe). For factual material on the Counting itself, the app draws on chabad.org's articles on Sefirat HaOmer.</p>
+  </details>
+
+  <details>
+    <summary>Does the app collect any of my data?</summary>
+    <p>No. The app stores nothing about you, contacts no servers, and shows no advertising. Your reminder time and appearance preference are saved only on your device. See the <a href="privacy.html">privacy policy</a> for full details.</p>
+  </details>
+
+  <details>
+    <summary>I have a suggestion or found a content error</summary>
+    <p>Please email <a href="mailto:jiri.landovsky@icloud.com?subject=Counting%20of%20Omer%20feedback">jiri.landovsky@icloud.com</a>. Corrections to Hebrew transliterations, sefirot meanings, or Chassidic sources are especially welcome.</p>
+  </details>
+</section>
+
+<hr>
+
+<section id="contact">
+  <h2>Contact &amp; support</h2>
+  <div class="card contact-card">
+    <p>For any question, issue, or feedback about the app:</p>
+    <p><a href="mailto:jiri.landovsky@icloud.com?subject=Counting%20of%20Omer%20support">jiri.landovsky@icloud.com</a></p>
+    <p style="font-size: 14px; color: var(--text-muted); margin-top: 12px;">I usually reply within a few days. Please mention your iOS version and device model if reporting a bug.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Counting of Omer · בס״ד</p>
+  <p>May the count carry you well — from Pesach to Sinai.</p>
+</footer>
+
+</div>
+</body>
+</html>
